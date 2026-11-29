@@ -158,6 +158,8 @@
       btn[b[0]] = x; bar.appendChild(x);
     });
     if (!(o.buttons || []).length) bar.hidden = true;
+    /* the picture's buttons, clearly buttons, the same in every lab (labs-shared/picbuttons; Daniel, 28 Nov 2026, his choice B) */
+    else if (global.PicButtons) global.PicButtons.mark(bar);
     var fig = h('figure', 'memv__fig');
     var svg = document.createElementNS(K.NS, 'svg');
     svg.setAttribute('class', 'memv__svg'); svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', o.aria || '');
@@ -277,10 +279,12 @@
       raf = requestAnimationFrame(loop);
     }
     var ro = global.ResizeObserver ? new ResizeObserver(function () { if (root.isConnected) full(); }) : null;
-    if (ro) ro.observe(root);
+    /* the button row too: it settles to one row after the first drawing (labs-shared/picbuttons fits its words), and the
+       picture must then take the room it gives back (29 Nov 2026: the anaerobic picture stayed 35 px short) */
+    if (ro) { ro.observe(root); ro.observe(bar); }
     return {
       el: root, pill: pill, names: names, paint: paint, full: full,
-      press: function (id) { Object.keys(btn).forEach(function (k) { btn[k].setAttribute('aria-pressed', k === id ? 'true' : 'false'); }); },
+      press: function (id) { Object.keys(btn).forEach(function (k) { if (!/--act\b/.test(btn[k].className)) btn[k].setAttribute('aria-pressed', k === id ? 'true' : 'false'); }); },
       button: function (id) { return btn[id]; },
       start: function () { running = true; tsLast = null; if (!raf) raf = requestAnimationFrame(loop); full(); },
       stop: function () { running = false; if (raf) cancelAnimationFrame(raf); raf = null; },

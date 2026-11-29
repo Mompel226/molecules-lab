@@ -65,6 +65,7 @@
       x.addEventListener('click', function () { click(q[0]); }); btn[q[0]] = x; b.appendChild(x);
     });
     var fig = V.el.querySelector('.memv__fig'); V.el.insertBefore(b, fig);
+    if (window.PicButtons) window.PicButtons.mark(b, { ask: false });   /* a second row: the key look, no words (28 Nov 2026) */
     return { el: b, press: function (id) { Object.keys(btn).forEach(function (k) { btn[k].setAttribute('aria-pressed', k === id ? 'true' : 'false'); }); } };
   }
 
@@ -531,7 +532,7 @@
     };
     var V = MV({
       scene: scene, aria: 'A spotting tile with four foods and iodine solution; and five tubes of Benedict’s solution, before and after heating.',
-      barLabel: 'The test', buttons: [['iodine', 'Iodine test'], ['ben', 'Benedict’s test'], ['act', 'Add iodine solution', 'memv__btn--go'], ['clear', 'Start again']], read: [['s', 'Shown:']], bands: '',
+      barLabel: 'The test', buttons: [['iodine', 'Iodine test'], ['ben', 'Benedict’s test'], ['act', 'Add iodine solution', 'memv__btn--go memv__btn--act'], ['clear', 'Start again', 'memv__btn--act']], read: [['s', 'Shown:']], bands: '',
       onButton: function (id) {
         if (id === 'iodine' || id === 'ben') { set(id); ctx.pick(id === 'ben' ? 'benedict' : 'iodine', { stay: true }); }
         else if (id === 'act') { on = true; if (V.isStill()) k = 1; sync(); }
@@ -583,7 +584,7 @@
     };
     var V = MV({
       scene: scene, aria: 'Two test tubes, a food and water as a control. Press to carry out the biuret test, the ethanol emulsion test or the DCPIP test.',
-      barLabel: 'The test', buttons: [['biuret', 'Biuret'], ['emulsion', 'Ethanol emulsion'], ['dcpip', 'DCPIP'], ['act', 'Add', 'memv__btn--go'], ['clear', 'Start again']], read: [['s', 'Shown:']], liveNames: true, bands: 'T',
+      barLabel: 'The test', buttons: [['biuret', 'Biuret'], ['emulsion', 'Ethanol emulsion'], ['dcpip', 'DCPIP'], ['act', 'Add', 'memv__btn--go memv__btn--act'], ['clear', 'Start again', 'memv__btn--act']], read: [['s', 'Shown:']], liveNames: true, bands: 'T',
       onButton: function (id) {
         if (CASE[id]) { set(id); ctx.pick(id, { stay: true }); }
         else if (id === 'act') { on = true; if (V.isStill()) k = 1; sync(); }
