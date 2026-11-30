@@ -7,7 +7,7 @@
 [![Open the lab](https://img.shields.io/badge/▶_Open_the_lab-0969DA?style=for-the-badge&logoColor=white)](https://nlcsbiology.com/molecules-lab/)
 
 ![8 stations](https://img.shields.io/badge/8-stations-0F6B57)
-![70 questions](https://img.shields.io/badge/70-questions-8A5A0E)
+![65 questions](https://img.shields.io/badge/65-questions-8A5A0E)
 ![Marks itself](https://img.shields.io/badge/questions-mark_themselves-0B6A8C)
 ![No sign-up](https://img.shields.io/badge/students-no_sign--up_needed-6FA287)
 
@@ -28,7 +28,7 @@ the answer.
 |  |  |
 |---|---|
 | 🧭 **8 stations** | the chemical elements · carbohydrates · fats and oils · proteins · the structure of DNA · testing for starch and sugars · testing for protein, fats and vitamin C · the food test bench |
-| ✍️ **70 questions** | fill the gaps · multiple choice · put in order · match up · sort into groups |
+| ✍️ **65 questions** | fill the gaps · multiple choice · put in order · match up · sort into groups |
 | ⚛️ **Real molecules** | models of glucose, a fatty acid and an amino acid, built from true bond lengths and angles: turn them and light up one element at a time |
 | 🎬 **Step by step** | a chain down to its atoms, glucose joining as starch, glycogen and cellulose, a fat from its parts, a protein folding, DNA coiling, and each of the five food tests |
 | 🧪 **A working bench** | choose a food and a test and carry it out. Each food gives its true result, a step left out has its true outcome, a notebook records what you saw, and a mystery food tests you |
