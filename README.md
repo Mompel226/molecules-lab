@@ -15,7 +15,7 @@ by **Dr Daniel Mompel Riera**
 
 </div>
 
-![The Molecules Lab: a turning model of a DNA double helix beside the station's cards](docs/img/screen.jpg)
+![The Molecules Lab: a turning model of a glucose molecule, its carbon, hydrogen and oxygen atoms, beside the station The chemical elements](docs/img/screen.jpg)
 
 ---
 
@@ -34,6 +34,8 @@ the answer.
 | 🧪 **A working bench** | choose a food and a test and carry it out. Each food gives its true result, a step left out has its true outcome, a notebook records what you saw, and a mystery food tests you |
 | 🎥 **Real films** | the iodine, Benedict’s, biuret and DCPIP tests in a real laboratory |
 | 📖 **A shared glossary** | one wording per term, the same in every lab; press 한국어, 中文 or 日本語 to see each word's name in Korean, Chinese or Japanese, and 🔊 to hear the hard words |
+| 🎓 **IB and beyond, your choice** | a switch at the top of every station's Learn tab, *Show IB and beyond the syllabus*: on the first time a pupil opens the lab; turned off, it hides the IB lines and the ideas beyond the IGCSE syllabus, and the lab remembers the choice |
+| ✏️ **Typed answers** | hyphens and spaces do not count (*semi-permeable* = *semipermeable*); the right word with another ending or a small spelling slip counts as right, shown in amber with a short note so the pupil puts it right; a word that could be another term is never accepted by its sound |
 
 > [!NOTE]
 > **The right answers are stored only as scrambled fingerprints.** The lab can tell a student they are wrong, but its
